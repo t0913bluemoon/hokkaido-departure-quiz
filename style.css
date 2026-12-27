@@ -1,0 +1,13 @@
+*{box-sizing:border-box}body{margin:0;font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",sans-serif;background:#1f2e4a;color:#f2ead8}
+.wrap{max-width:560px;margin:0 auto;padding:28px 18px 48px}header{text-align:center}.en{letter-spacing:.35em;font-size:.72rem;color:#c9a968}
+h1{font-family:"Hiragino Mincho ProN","Yu Mincho",serif;font-size:2.4rem}.lead{line-height:1.8;color:#d8cfb8}
+.panel{background:#f7f1e3;color:#2c2418;border-radius:18px;padding:20px;margin-top:24px;box-shadow:0 12px 32px rgba(0,0,0,.35)}
+.meta{display:flex;justify-content:space-between;font-weight:700;color:#5b4a2f}
+.question{text-align:center;margin:20px 0}.question .station{font-family:serif;font-size:2rem;font-weight:800}
+.question p{line-height:1.8}.choices{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.choices button{padding:16px;font:inherit;font-size:1.25rem;font-weight:800;border:2px solid #c9b98d;border-radius:14px;background:#fffdf6;cursor:pointer}
+.choices button.correct{border-color:#2e7d4f;background:#eef7ee}.choices button.wrong{border-color:#b04a3a;background:#fbf0ec}
+.result{margin-top:16px;line-height:1.8;background:#efe5cd;border-radius:12px;padding:14px}
+.primary,.ghost{width:100%;margin-top:16px;padding:15px;border-radius:999px;font:inherit;font-weight:800;cursor:pointer}
+.primary{border:0;background:#a84a3b;color:#fff}.ghost{border:2px solid #8a6d3b;background:transparent;color:#5b4a2f}
+footer{color:#b9ad93;line-height:1.8;font-size:.85rem;margin-top:20px}
